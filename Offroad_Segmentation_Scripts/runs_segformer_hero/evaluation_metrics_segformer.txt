@@ -1,0 +1,4 @@
+HERO RUN RESULTS (SEGFORMER MIT-B1)
+==================================================
+Best Val IoU: 0.5427 (Epoch 10)
+Best Val Acc: 0.8683

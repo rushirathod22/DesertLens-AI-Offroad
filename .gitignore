@@ -2,8 +2,7 @@
 Offroad_Segmentation_Training_Dataset/
 Offroad_Segmentation_testImages/
 
-# Ongoing Hero Run Training (User specifically requested exclusion)
-Offroad_Segmentation_Scripts/runs_segformer_hero/
+Offroad_Segmentation_Scripts/test_results_segformer/
 
 # Python Exclusions
 __pycache__/
