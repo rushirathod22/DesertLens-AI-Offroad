@@ -1,0 +1,26 @@
+# Datasets (Massive 10GB+)
+Offroad_Segmentation_Training_Dataset/
+Offroad_Segmentation_testImages/
+
+# Ongoing Hero Run Training (User specifically requested exclusion)
+Offroad_Segmentation_Scripts/runs_segformer_hero/
+
+# Python Exclusions
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+.ipynb_checkpoints/
+
+# Node/Web Exclusions
+node_modules/
+dist/
+.env
+.DS_Store
+.vscode/
+
+# Build artifacts
+*.log
+*.zip
+*.tar.gz

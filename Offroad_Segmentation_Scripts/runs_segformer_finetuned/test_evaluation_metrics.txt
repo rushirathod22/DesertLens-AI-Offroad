@@ -1,0 +1,17 @@
+TEST DATASET EVALUATION (FINETUNED SEGFORMER)
+==================================================
+  Mean IoU:       0.2885
+  Mean Dice:      0.3588
+  Pixel Accuracy: 0.6614
+==================================================
+
+Per-Class IoU:
+  Trees               : 0.1785
+  Lush Bushes         : 0.0009
+  Dry Grass           : 0.3443
+  Dry Bushes          : 0.1703
+  Ground Clutter      : 0.0000
+  Logs                : 0.0000
+  Rocks               : 0.0796
+  Landscape           : 0.6270
+  Sky                 : 0.9790

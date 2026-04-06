@@ -1,0 +1,19 @@
+TRAINING RESULTS (SEGFORMER)
+==================================================
+
+Final Metrics:
+  Final Train Loss:     0.3365
+  Final Val Loss:       0.3325
+  Final Train IoU:      0.5872
+  Final Val IoU:        0.5395
+  Final Train Dice:     0.7147
+  Final Val Dice:       0.7167
+  Final Train Accuracy: 0.8687
+  Final Val Accuracy:   0.8686
+==================================================
+
+Best Results:
+  Best Val IoU:      0.5395 (Epoch 7)
+  Best Val Dice:     0.7167 (Epoch 7)
+  Best Val Accuracy: 0.8686 (Epoch 7)
+  Lowest Val Loss:   0.3325 (Epoch 7)
